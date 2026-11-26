@@ -1,0 +1,6 @@
+# Copy to .dev.vars and add a key obtained from the provider.
+# Keep this file local; it is excluded by .gitignore.
+GEMINI_API_KEY=
+GEMINI_MODEL=gemini-2.5-flash
+SPORTS_API_BASE_URL=
+SPORTS_API_KEY=
